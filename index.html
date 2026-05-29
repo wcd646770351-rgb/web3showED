@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Onchain Ecosystem Observatory</title>
+    <meta
+      name="description"
+      content="A bilingual visual guide to blockchain ecosystems, from base layer and infrastructure to products, communities, jobs, token flows, and everyday users."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Onchain Ecosystem Observatory" />
+    <meta
+      property="og:description"
+      content="Understand blockchain ecosystems step by step: base layer, applications, community, jobs, token value, and user impact."
+    />
+    <meta property="og:image" content="./assets/blockchain-ecosystem-hero.png" />
+    <meta property="og:image:alt" content="Blockchain ecosystem layers visual" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Onchain Ecosystem Observatory" />
+    <meta
+      name="twitter:description"
+      content="A bilingual visual guide to blockchain ecosystems, from base layer to everyday users."
+    />
+    <meta name="twitter:image" content="./assets/blockchain-ecosystem-hero.png" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#content" data-i18n="skipLink">Skip to main content</a>
+
+    <header class="site-header">
+      <nav class="nav" aria-label="Main navigation" data-i18n-aria-label="mainNav">
+        <a class="brand" href="#top" aria-label="Onchain Ecosystem Observatory home" data-i18n-aria-label="brandAria">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span data-i18n="brand">Onchain Ecosystem Observatory</span>
+        </a>
+        <div class="nav-actions">
+          <div class="nav-links">
+            <a href="#layers" data-i18n="navLayers">Layers</a>
+            <a href="#ecosystem" data-i18n="navEcosystem">Ecosystem</a>
+            <a href="#build" data-i18n="navBuild">Build</a>
+            <a href="#roles" data-i18n="navRoles">Roles</a>
+            <a href="#users" data-i18n="navUsers">Users</a>
+          </div>
+          <div class="language-switch" id="language-switch" aria-label="Language selector" data-i18n-aria-label="languageSwitch">
+            <button type="button" data-lang="zh" aria-pressed="true">中文</button>
+            <button type="button" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="content">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <img
+          class="hero-art"
+          src="./assets/blockchain-ecosystem-hero.png"
+          alt="A blockchain ecosystem visual made of layered platforms, links, and network nodes"
+          data-i18n-alt="heroAlt"
+        />
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow" data-i18n="heroEyebrow">Understand an ecosystem through one chain</p>
+          <h1 id="hero-title">
+            <span data-i18n="heroTitleA">Understand blockchain </span><span class="mobile-break" data-i18n="heroTitleB">from bottom to top.</span>
+          </h1>
+          <p class="hero-copy" data-i18n="heroCopy">
+            From consensus, nodes, and smart contracts to products, communities, jobs, token value, and everyday user actions, follow the whole system as one clear chain.
+          </p>
+
+          <div class="chain-console" aria-label="Choose a blockchain to explore" data-i18n-aria-label="chainConsole">
+            <div class="console-head">
+              <span data-i18n="chooseChain">Choose a chain</span>
+              <strong id="selected-chain-label">Ethereum</strong>
+            </div>
+            <div class="chain-picker" id="chain-picker"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="spotlight section-band" aria-live="polite">
+        <div class="section-inner spotlight-grid">
+          <div>
+            <p class="eyebrow" data-i18n="spotlightEyebrow">Chain character</p>
+            <h2 id="chain-name">Ethereum</h2>
+            <p class="lead" id="chain-summary"></p>
+          </div>
+          <div class="facts" id="chain-facts"></div>
+        </div>
+      </section>
+
+      <section class="section-band layers-section" id="layers" aria-labelledby="layers-title">
+        <div class="section-inner">
+          <div class="section-heading">
+            <p class="eyebrow">Step by step</p>
+            <h2 id="layers-title" data-i18n="layersTitle">What happens from the base layer to the application layer?</h2>
+            <p data-i18n="layersCopy">
+              Think of a blockchain as an open city: the base layer is roads and rules, the middle layer is where builders create infrastructure, and the top layer is where users and communities live.
+            </p>
+          </div>
+
+          <div class="layer-map" id="layer-map"></div>
+        </div>
+      </section>
+
+      <section class="section-band ecosystem-section" id="ecosystem" aria-labelledby="ecosystem-title">
+        <div class="section-inner ecosystem-layout">
+          <div class="section-heading compact">
+            <p class="eyebrow" data-i18n="ecosystemEyebrow">Ecosystem map</p>
+            <h2 id="ecosystem-title" data-i18n="ecosystemTitle">What usually grows on this chain?</h2>
+            <p data-i18n="ecosystemCopy">
+              An ecosystem is not one project. It is a network of roles: infrastructure lowers the barrier, apps attract users, and liquidity plus community keep the system moving.
+            </p>
+          </div>
+          <div class="ecosystem-grid" id="ecosystem-grid"></div>
+        </div>
+      </section>
+
+      <section class="section-band build-section" id="build" aria-labelledby="build-title">
+        <div class="section-inner">
+          <div class="section-heading">
+            <p class="eyebrow">Build path</p>
+            <h2 id="build-title" data-i18n="buildTitle">How do teams build an onchain product?</h2>
+            <p data-i18n="buildCopy">
+              An onchain product is more than a web page. It includes wallet connection, contracts, indexing, security review, liquidity, community feedback, and ongoing governance.
+            </p>
+          </div>
+
+          <div class="product-tabs" id="product-tabs" role="tablist" aria-label="Product types" data-i18n-aria-label="productTabs"></div>
+          <div class="build-workflow" id="build-workflow"></div>
+        </div>
+      </section>
+
+      <section class="section-band value-section" id="value" aria-labelledby="value-title">
+        <div class="section-inner value-layout">
+          <div class="section-heading compact">
+            <p class="eyebrow">Money flow</p>
+            <h2 id="value-title" data-i18n="valueTitle">How does money move, and where does value come from?</h2>
+            <p data-i18n="valueCopy">
+              Tokens are not just symbols that go up and down. They often connect usage costs, security budgets, incentives, governance rights, and market expectations.
+            </p>
+          </div>
+
+          <div class="flow-board">
+            <div class="flow-line" id="flow-line"></div>
+            <div class="profit-panel">
+              <h3 data-i18n="profitTitle">How do projects make money?</h3>
+              <div id="profit-grid" class="profit-grid"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-band roles-section" id="roles" aria-labelledby="roles-title">
+        <div class="section-inner">
+          <div class="section-heading">
+            <p class="eyebrow">People layer</p>
+            <h2 id="roles-title" data-i18n="rolesTitle">How does the community work, and what roles are needed?</h2>
+            <p data-i18n="rolesCopy">
+              A blockchain project is not only programmers. A mature ecosystem needs engineering, product, operations, growth, research, security, compliance, and governance working together.
+            </p>
+          </div>
+
+          <div class="role-filter" id="role-filter" aria-label="Role filter" data-i18n-aria-label="roleFilter"></div>
+          <div class="role-grid" id="role-grid"></div>
+        </div>
+      </section>
+
+      <section class="section-band users-section" id="users" aria-labelledby="users-title">
+        <div class="section-inner users-layout">
+          <div class="section-heading compact">
+            <p class="eyebrow">User reality</p>
+            <h2 id="users-title" data-i18n="usersTitle">What do everyday users do, and how are they affected?</h2>
+            <p data-i18n="usersCopy">
+              For ordinary users, the first step is not understanding every technical detail. It is knowing what they are doing, where the money is, what the risks are, and who can change the rules.
+            </p>
+          </div>
+
+          <div class="journey-panel">
+            <div class="journey-tabs" id="journey-tabs" role="tablist" aria-label="User scenarios" data-i18n-aria-label="journeyTabs"></div>
+            <div class="journey-card" id="journey-card"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-band glossary-section" id="glossary" aria-labelledby="glossary-title">
+        <div class="section-inner">
+          <div class="section-heading">
+            <p class="eyebrow">Cheat sheet</p>
+            <h2 id="glossary-title" data-i18n="glossaryTitle">10 terms to understand the onchain world</h2>
+          </div>
+          <div class="glossary-grid" id="glossary-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p data-i18n="footer">
+        For educational demonstration only. This is not investment advice. Onchain products and ecosystems change over time; check official docs, contract addresses, and risk notices before using anything.
+      </p>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
