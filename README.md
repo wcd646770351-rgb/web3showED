@@ -6,9 +6,18 @@ Web3ShowED is a bilingual static learning website for understanding how a blockc
 
 Web3ShowED 是一个中英双语 Web3 视觉学习网站，用“从底层到上层”的方式解释一条区块链生态如何运作，适合给新手、Builder、社区贡献者和普通用户建立整体认知。
 
+## Screenshots
+
+![English home screen](assets/screenshots/home-en.png)
+
+![English layered explainer](assets/screenshots/layers-en.png)
+
+![English build workflow](assets/screenshots/build-en.png)
+
 ## Highlights
 
 - Bilingual Chinese / English interface with local language memory.
+- Supports direct language links such as `?lang=en` and `?lang=zh`.
 - Covers Ethereum, Bitcoin, Solana, Base, Polygon, Arbitrum, and Cosmos.
 - Layer-by-layer explanation of consensus, nodes, execution, tooling, apps, governance, token economics, and users.
 - Product-building paths for DeFi, NFT / Creator, Infrastructure, and Community / DAO projects.

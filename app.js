@@ -803,7 +803,11 @@ const content = {
   },
 };
 
-let currentLang = localStorage.getItem("web3-ecosystem-lang") || "zh";
+const pageParams = new URLSearchParams(window.location.search);
+const initialLang = pageParams.get("lang");
+const initialShotMode = pageParams.get("shot");
+if (initialShotMode) document.documentElement.dataset.shot = initialShotMode;
+let currentLang = content[initialLang] ? initialLang : localStorage.getItem("web3-ecosystem-lang") || "zh";
 if (!content[currentLang]) currentLang = "zh";
 
 let selectedChain = "ethereum";
@@ -1135,6 +1139,25 @@ function boot() {
   });
 
   renderAll();
+
+  const initialShot = new URLSearchParams(window.location.search).get("shot");
+  const shotTargets = {
+    layers: "#layers",
+    ecosystem: "#ecosystem",
+    build: "#build",
+    roles: "#roles",
+    users: "#users",
+  };
+
+  if (shotTargets[initialShot]) {
+    window.setTimeout(() => {
+      const target = document.querySelector(shotTargets[initialShot]);
+      if (!target) return;
+      document.documentElement.dataset.shot = initialShot;
+      target.scrollIntoView({ block: "start", inline: "nearest" });
+      window.scrollBy(0, -80);
+    }, 300);
+  }
 }
 
 boot();

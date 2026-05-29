@@ -1036,6 +1036,19 @@ h3 {
   margin: 0 auto;
 }
 
+html[data-shot="layers"] .hero,
+html[data-shot="layers"] .spotlight,
+html[data-shot="build"] .hero,
+html[data-shot="build"] .spotlight,
+html[data-shot="build"] .layers-section,
+html[data-shot="build"] .ecosystem-section {
+  display: none;
+}
+
+html[data-shot] .site-header {
+  position: static;
+}
+
 .reveal-item {
   opacity: 0;
   transform: translateY(18px);
